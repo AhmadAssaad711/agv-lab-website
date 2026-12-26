@@ -6,11 +6,11 @@ title: Research
 {% if site.data.projects.size > 0 %}
   {% assign topics = site.data.projects | group_by: "topic" %}
   {% for topic in topics %}
-    <h2>{{ topic.name | escape }}</h2>
+    <h2 class="section-heading">{{ topic.name | escape }}</h2>
     {% for project in topic.items %}<article class="entry">
       <h3>{{ project.title | escape }}</h3>
       {% if project.summary %}<p>{{ project.summary | escape }}</p>{% endif %}
       <div class="links">{% if project.project_url %}<a href="{{ project.project_url | escape }}">Project page</a>{% endif %}{% if project.code_url %}<a href="{{ project.code_url | escape }}">Code</a>{% endif %}</div>
     </article>{% endfor %}
   {% endfor %}
-{% else %}<p class="empty">Research projects will be listed here as the catalogue is completed.</p>{% endif %}
+{% else %}<p class="empty">Research areas and project details to be added.</p>{% endif %}

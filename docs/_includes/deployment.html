@@ -1,0 +1,21 @@
+<h1>Deployment</h1>
+<p>Vehicle platforms, prototypes, software integration, and experimental work.</p>
+{% if site.data.fyps.size > 0 %}
+  {% assign deployments = site.data.fyps | sort: "academic_year" | reverse %}
+  {% assign years = deployments | group_by: "academic_year" %}
+  {% for year in years %}
+    {% if year.name != "" %}<h2 class="year">{{ year.name | escape }}</h2>{% endif %}
+    {% for project in year.items %}
+    <article class="entry">
+      <h3>{{ project.title | escape }}</h3>
+      {% if project.team %}<p>{{ project.team | join: ", " | escape }}</p>{% endif %}
+      {% if project.status %}<p class="meta">{{ project.status | escape }}</p>{% endif %}
+      {% if project.summary %}<p>{{ project.summary | escape }}</p>{% endif %}
+      {% if project.code_url or project.report_url %}<div class="links">
+        {% if project.code_url %}<a href="{{ project.code_url | escape }}">[Code]</a>{% endif %}
+        {% if project.report_url %}<a href="{{ project.report_url | escape }}">[Report]</a>{% endif %}
+      </div>{% endif %}
+    </article>
+    {% endfor %}
+  {% endfor %}
+{% else %}<p class="empty">Details to be added.</p>{% endif %}

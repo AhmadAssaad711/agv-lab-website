@@ -3,24 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title != "Home" %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <title>{% if page.title != "Home" %}{{ page.title | escape }} | {% endif %}{{ site.data.lab.full_name | default: site.title | escape }}</title>
+  {% if page.canonical_path %}<link rel="canonical" href="{{ page.canonical_path | absolute_url }}">{% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}">{{ site.data.lab.name | escape }}</a>
-    <nav aria-label="Main navigation">
-      {% assign items = "Home|/,Research|/research/,Publications|/publications/,FYPs|/fyps/,People|/people/" | split: "," %}
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="{{ '/' | relative_url }}">{{ site.data.lab.full_name | default: site.data.lab.name | escape }}</a>
+      <p class="affiliation">{{ site.data.lab.affiliation | escape }}</p>
+    </div>
+    <div class="navigation"><nav class="wrap" aria-label="Main navigation">
+      {% assign items = "Home|/,Research|/research/,Publications|/publications/,Deployment|/deployment/,People|/people/" | split: "," %}
       {% for item in items %}{% assign pair = item | split: "|" %}
-      <a href="{{ pair[1] | relative_url }}"{% if page.url == pair[1] %} aria-current="page"{% endif %}>{{ pair[0] }}</a>
+      <a href="{{ pair[1] | relative_url }}"{% if page.url == pair[1] or page.nav_section == pair[1] %} aria-current="page"{% endif %}>{{ pair[0] }}</a>
       {% endfor %}
-    </nav>
-  </div></header>
+    </nav></div>
+  </header>
   <main id="main" class="wrap">{{ content }}</main>
-  <footer class="site-footer"><div class="wrap footer-inner">
-    <span>{{ site.data.lab.name | escape }} · {{ site.data.lab.affiliation | escape }}</span>
-    <a href="https://github.com/AhmadAssaad711/agv-lab-website">Website source</a>
-  </div></footer>
+  <footer class="site-footer wrap">
+    <span>{{ site.data.lab.name | escape }} &middot; {{ site.data.lab.affiliation | escape }}</span>
+    <span><a href="https://github.com/AhmadAssaad711/agv-lab-website">Website source</a></span>
+  </footer>
 </body>
 </html>

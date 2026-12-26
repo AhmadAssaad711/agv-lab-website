@@ -1,0 +1,13 @@
+{% assign publication = include.paper %}
+<li class="citation">
+  <p class="citation-title">{{ publication.title | escape }}</p>
+  <p class="citation-authors">{{ publication.authors | join: ", " | escape }}</p>
+  <p class="citation-venue"><em>{{ publication.venue | escape }}</em>{% if publication.year %}, {{ publication.year }}{% endif %}{% if publication.status == "Preprint" %} (preprint){% endif %}.</p>
+  {% if publication.paper_url or publication.code_url or publication.project_url %}
+  <div class="links">
+    {% if publication.paper_url %}<a href="{{ publication.paper_url | escape }}">[Paper]</a>{% endif %}
+    {% if publication.code_url %}<a href="{{ publication.code_url | escape }}">[Code]</a>{% endif %}
+    {% if publication.project_url %}<a href="{{ publication.project_url | escape }}">[Project]</a>{% endif %}
+  </div>
+  {% endif %}
+</li>
