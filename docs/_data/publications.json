@@ -1,0 +1,53 @@
+[
+  {
+    "id": "pothole-detection-2025",
+    "title": "An End-to-End Pothole Detection and Avoidance System for Autonomous Ground Vehicles",
+    "authors": [
+      "Omar Chaaban",
+      "Leen Daher",
+      "Yara Ghaddar",
+      "Nader Zantout",
+      "Daniel Asmar",
+      "Naseem Daher"
+    ],
+    "status": "Published",
+    "year": 2025,
+    "venue": "2025 International Conference on Control, Automation, and Instrumentation (IC2AI)",
+    "paper_url": null,
+    "doi": null,
+    "code_url": "https://github.com/AUBVRL/pothole-detection-avoidance-agv",
+    "project_url": null
+  },
+  {
+    "id": "lebanese-road-policies-2026",
+    "title": "Translation and Prioritization of Lebanese Road Policies for Context-Aware Autonomous Driving in Developing Countries",
+    "authors": [
+      "Claritta M. Khoury",
+      "Raghad Al Agha",
+      "Naseem Daher"
+    ],
+    "status": "Published",
+    "year": 2026,
+    "venue": "2026 IEEE 5th International Multidisciplinary Conference on Engineering Technology (IMCET)",
+    "paper_url": "https://doi.org/10.1109/IMCET69180.2026.11503746",
+    "doi": "10.1109/IMCET69180.2026.11503746",
+    "code_url": null,
+    "project_url": null
+  },
+  {
+    "id": "opportunity-cost-option-critic",
+    "title": "Opportunity-Cost Option-Critic: Adaptive Switching Costs for Robust Hierarchical Reinforcement Learning",
+    "authors": [
+      "Khaled Ammoura",
+      "Aya Kayal",
+      "Naseem Daher"
+    ],
+    "status": "Preprint",
+    "year": 2026,
+    "venue": "arXiv:2611.14099",
+    "paper_url": "https://arxiv.org/abs/2611.14099",
+    "doi": null,
+    "code_url": null,
+    "project_url": null
+  }
+]
