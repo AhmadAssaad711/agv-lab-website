@@ -1,0 +1,18 @@
+---
+layout: default
+title: Publications
+---
+<h1>Publications</h1>
+{% assign papers = site.data.publications | sort: "year" | reverse %}
+{% for paper in papers %}
+  <article class="entry">
+    <p class="entry-title">{% if paper.paper_url %}<a href="{{ paper.paper_url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</p>
+    <p>{{ paper.authors | join: ", " | escape }}</p>
+    <p class="meta">{{ paper.venue | escape }} · {{ paper.year }} · {{ paper.status | escape }}</p>
+    {% if paper.paper_url or paper.code_url or paper.project_url %}<div class="links">
+      {% if paper.paper_url %}<a href="{{ paper.paper_url | escape }}">Paper</a>{% endif %}
+      {% if paper.code_url %}<a href="{{ paper.code_url | escape }}">Code</a>{% endif %}
+      {% if paper.project_url %}<a href="{{ paper.project_url | escape }}">Project page</a>{% endif %}
+    </div>{% endif %}
+  </article>
+{% endfor %}

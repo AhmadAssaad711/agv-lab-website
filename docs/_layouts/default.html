@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title != "Home" %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.data.lab.name | escape }}</a>
+    <nav aria-label="Main navigation">
+      {% assign items = "Home|/,Research|/research/,Publications|/publications/,FYPs|/fyps/,People|/people/" | split: "," %}
+      {% for item in items %}{% assign pair = item | split: "|" %}
+      <a href="{{ pair[1] | relative_url }}"{% if page.url == pair[1] %} aria-current="page"{% endif %}>{{ pair[0] }}</a>
+      {% endfor %}
+    </nav>
+  </div></header>
+  <main id="main" class="wrap">{{ content }}</main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <span>{{ site.data.lab.name | escape }} · {{ site.data.lab.affiliation | escape }}</span>
+    <a href="https://github.com/AhmadAssaad711/agv-lab-website">Website source</a>
+  </div></footer>
+</body>
+</html>

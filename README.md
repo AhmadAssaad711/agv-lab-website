@@ -29,4 +29,4 @@ docs/
 
 Only include venues for accepted/published papers. Incomplete or unapproved submissions must stay out of the public repository until cleared for disclosure; never commit private manuscripts, restricted datasets, or private links.
 
-This is infrastructure only. No page or layout has been implemented. When the site is ready, enable GitHub Pages under Settings → Pages with the main branch and /docs as publishing source. Expected URL: https://ahmadassaad711.github.io/agv-lab-website/.
+This is a minimal navigable scaffold with no finalized visual design or unverified project content. The static Jekyll pages consume the data files above. Use GitHub Pages with the main branch and /docs as publishing source. Expected URL: https://ahmadassaad711.github.io/agv-lab-website/.

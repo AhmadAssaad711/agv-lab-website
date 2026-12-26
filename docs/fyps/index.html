@@ -1,0 +1,14 @@
+---
+layout: default
+title: FYPs
+---
+<h1>Final-year projects</h1>
+{% if site.data.fyps.size > 0 %}
+  {% assign fyps = site.data.fyps | sort: "academic_year" | reverse %}
+  {% for fyp in fyps %}<article class="entry">
+    <p class="meta">{{ fyp.academic_year | escape }}</p><h3>{{ fyp.title | escape }}</h3>
+    {% if fyp.team %}<p>{{ fyp.team | join: ", " | escape }}</p>{% endif %}
+    {% if fyp.summary %}<p>{{ fyp.summary | escape }}</p>{% endif %}
+    <div class="links">{% if fyp.code_url %}<a href="{{ fyp.code_url | escape }}">Code</a>{% endif %}{% if fyp.report_url %}<a href="{{ fyp.report_url | escape }}">Report</a>{% endif %}</div>
+  </article>{% endfor %}
+{% else %}<p class="empty">The final-year project archive is being prepared.</p>{% endif %}
