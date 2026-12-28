@@ -2,18 +2,50 @@
 layout: default
 title: Home
 ---
-<section class="{% if site.data.lab.image %}intro-with-image{% else %}introduction{% endif %}">
+<section class="intro-with-image">
   <div>
     <h1>About the lab</h1>
-    {% if site.data.lab.description %}<p>{{ site.data.lab.description | escape }}</p>{% endif %}
+    <p>Our research focuses on autonomous ground vehicles operating in unstructured environments, particularly where conventional assumptions about road infrastructure, traffic behaviour and driving rules no longer hold.</p>
+    <p>Our objective is to extend the applicability of autonomous driving to such environments, which are prevalent across the Global South.</p>
     {% if site.data.lab.contact_url %}<p><a href="{{ site.data.lab.contact_url | escape }}">Contact the lab</a></p>{% endif %}
   </div>
-  {% if site.data.lab.image %}
   <figure>
-    <img src="{{ site.data.lab.image | relative_url }}" alt="{{ site.data.lab.image_caption | default: site.data.lab.name | escape }}">
-    {% if site.data.lab.image_caption %}<figcaption>{{ site.data.lab.image_caption | escape }}</figcaption>{% endif %}
+    <img src="{{ '/assets/images/dhaka-traffic.jpg' | relative_url }}" alt="Mixed vehicle traffic on Mirpur Road in Dhaka, Bangladesh" width="1000" height="750">
+    <figcaption>Mixed urban traffic in Dhaka, Bangladesh. <a href="https://commons.wikimedia.org/wiki/File:Dhaka%27s_traffic_jam,_Mirpur_Road.jpg">Photo: Yahya</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (resized).</figcaption>
   </figure>
-  {% endif %}
+</section>
+
+<section>
+  <h2 class="section-heading">Research approach</h2>
+  <p>Our work focuses on <strong>reinforcement learning</strong> and <strong>data-efficient learning methods</strong>, motivating the incorporation of physical models and domain knowledge into learning-based autonomy.</p>
+</section>
+
+<section>
+  <h2 class="section-heading">Research directions</h2>
+  <ul>
+    <li><strong>Safe Reinforcement Learning:</strong> Safety-constrained learning and motion planning in unstructured traffic.</li>
+    <li><strong>Decision-Making:</strong> Driving policies for highways, informal intersections, road hazards and interactions with other road users.</li>
+    <li><strong>Control and Dynamics:</strong> Vehicle dynamics modelling, steering and suspension control.</li>
+    <li><strong>Environment Understanding:</strong> Driver behaviour estimation, road hazard perception and representation of surrounding road users.</li>
+    <li><strong>Orchestration:</strong> Coordination and integration of independently developed driving policies.</li>
+  </ul>
+  <p><a href="{{ '/research/' | relative_url }}">Research projects</a></p>
+</section>
+
+<section>
+  <h2 class="section-heading">Deployment</h2>
+  <div class="{% if site.data.lab.deployment_image %}intro-with-image{% else %}introduction{% endif %}">
+    <div>
+      <p>AUB's NV-X1 electric research vehicle is equipped with drive-by-wire steering, braking and propulsion, 3D LiDAR, stereo vision, RTK-GPS, an IMU and onboard computing. Our longer-term objective is to integrate and validate our research on this platform.</p>
+      <p><a href="{{ '/deployment/' | relative_url }}">Deployment and experimental platforms</a></p>
+    </div>
+    {% if site.data.lab.deployment_image %}
+    <figure>
+      <img src="{{ site.data.lab.deployment_image | relative_url }}" alt="NV-X1 electric research vehicle on the AUB campus" loading="lazy">
+      <figcaption>AUB's NV-X1 research vehicle.</figcaption>
+    </figure>
+    {% endif %}
+  </div>
 </section>
 {% assign papers = site.data.publications | sort: "year" | reverse %}
 {% if papers.size > 0 %}
