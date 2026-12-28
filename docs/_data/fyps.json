@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "academic_year": "2025–2026",
+    "title": "Full-stack context-aware autonomous navigation",
+    "summary": "Integrated perception, decision-making, planning and vehicle interfaces using ROS 2 and Autoware. The work includes a ZED camera and IMU perception pipeline, a custom parking-structure map, Arduino-compatible actuation interfaces, and hierarchical driving behaviours explored in CARLA and SUMO. Hardware work included PCB redesign, steering corrections and braking-system inspection. Integration and planning were evaluated in simulation and RViz."
+  },
+  {
+    "academic_year": "2024–2025",
+    "title": "Context-aware navigation in complex traffic",
+    "summary": "Developed a navigation architecture combining stereo-camera-based YOLO detection and segmentation, 3D object representations, decision-making under partial observability, and a spatio-temporal safety corridor for local trajectory planning. The design targets real-time obstacle avoidance in informal traffic while accounting for smooth vehicle motion."
+  },
+  {
+    "academic_year": "2022–2023",
+    "title": "End-to-end pothole detection and avoidance",
+    "summary": "Developed a ROS 2 pipeline for pothole perception and avoidance using ZED stereo vision, onboard NVIDIA computing and Arduino-based actuation. The system was tested on the NV-X1 platform and the associated software is publicly available.",
+    "code_url": "https://github.com/AUBVRL/pothole-detection-avoidance-agv"
+  },
+  {
+    "academic_year": "2020–2021",
+    "title": "Economical perception and campus navigation",
+    "summary": "Developed stereo-camera-based mapping, localization and path planning for AUB campus navigation without an expensive 3D LiDAR. A ROS/Gazebo simulation was used to develop navigation and actuation commands for the real vehicle; the project also developed an Android driver-assistance application for collision warnings."
+  },
+  {
+    "academic_year": "2019–2020",
+    "title": "Autonomous self-balancing electric bicycle",
+    "summary": "Explored an earlier autonomy platform using LQR balance control, stereo-vision SLAM, A* path planning and pure-pursuit tracking. The balancing and navigation subsystems were investigated separately, with integrated navigation evaluated in ROS/Gazebo."
+  }
+]

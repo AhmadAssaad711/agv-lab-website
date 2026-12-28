@@ -5,8 +5,8 @@ title: Home
 <section class="intro-with-image">
   <div>
     <h1>About the lab</h1>
-    <p>Our research focuses on autonomous ground vehicles operating in unstructured environments, particularly where conventional assumptions about road infrastructure, traffic behaviour and driving rules no longer hold.</p>
-    <p>Our objective is to extend the applicability of autonomous driving to such environments, which are prevalent across the Global South.</p>
+    <p>Autonomous ground vehicles operating in developing countries face a distinct set of challenges: informal traffic patterns, inadequate road infrastructure and unpredictable road user behaviour. Conventional assumptions about lanes, right of way and road conditions often no longer hold.</p>
+    <p>At the American University of Beirut, we develop context-aware, learning-driven methods for autonomous navigation in these environments. Our objective is to enable vehicles to operate safely, robustly and adaptively in complex traffic, extending the applicability of autonomous driving to the Global South.</p>
     {% if site.data.lab.contact_url %}<p><a href="{{ site.data.lab.contact_url | escape }}">Contact the lab</a></p>{% endif %}
   </div>
   <figure>
@@ -17,7 +17,7 @@ title: Home
 
 <section>
   <h2 class="section-heading">Research approach</h2>
-  <p>Our work focuses on <strong>reinforcement learning</strong> and <strong>data-efficient learning methods</strong>, motivating the incorporation of physical models and domain knowledge into learning-based autonomy.</p>
+  <p>Our research centres on <strong>reinforcement learning</strong> and <strong>lean, data-efficient learning</strong>. Rather than relying exclusively on large amounts of data, we incorporate physical models, control-theoretic methods and domain knowledge into the learning process. The aim is to account for vehicle dynamics, safety constraints and interactions with the environment while retaining the adaptability of learning-based methods.</p>
 </section>
 
 <section>
@@ -36,7 +36,7 @@ title: Home
   <h2 class="section-heading">Deployment</h2>
   <div class="{% if site.data.lab.deployment_image %}intro-with-image{% else %}introduction{% endif %}">
     <div>
-      <p>AUB's NV-X1 electric research vehicle is equipped with drive-by-wire steering, braking and propulsion, 3D LiDAR, stereo vision, RTK-GPS, an IMU and onboard computing. Our longer-term objective is to integrate and validate our research on this platform.</p>
+      <p>AUB's NV-X1 electric research vehicle is equipped with drive-by-wire steering, braking and propulsion, 3D LiDAR, stereo vision, RTK-GPS, an IMU and onboard computing. Our work spans perception, navigation, actuation and full-stack software integration, with the objective of progressively transferring our research from simulation to the physical platform.</p>
       <p><a href="{{ '/deployment/' | relative_url }}">Deployment and experimental platforms</a></p>
     </div>
     {% if site.data.lab.deployment_image %}

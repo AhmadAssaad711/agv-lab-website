@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "topic": "Safe Reinforcement Learning",
+    "title": "Safety-constrained navigation in lane-less traffic",
+    "summary": "We investigate continuous-control reinforcement learning for navigation in dense, lane-less traffic, incorporating higher-order control barrier functions to account for vehicle dynamics and safety constraints.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Safe Reinforcement Learning",
+    "title": "Learning under safety constraints",
+    "summary": "We study how safety filters and safe-action guidance can be incorporated into policy learning, with particular attention to the mismatch between the learned policy and the action executed by the vehicle.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Decision-Making",
+    "title": "Highway navigation and driver interaction",
+    "summary": "Learning-based driving policies are investigated in the presence of heterogeneous traffic, including aggressive driving behaviour and interactions with other vehicles.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Decision-Making",
+    "title": "Informal and unsignalized intersections",
+    "summary": "We study decision-making under partial observability, including creeping to acquire information, yielding, and negotiating mixed traffic at intersections. Hierarchical reinforcement learning is also explored for coordinating high-level driving behaviours.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Decision-Making",
+    "title": "Road hazard avoidance",
+    "summary": "Our work on pothole avoidance accounts for both road-condition severity and interactions with surrounding traffic. We investigate how independently learned navigation and road-hazard avoidance policies can be combined.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Decision-Making",
+    "title": "Context-aware road policies",
+    "summary": "We investigate the representation and prioritization of Lebanese traffic regulations to inform autonomous decision-making in local driving contexts.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Control and Dynamics",
+    "title": "Vehicle dynamics and steering control",
+    "summary": "Work on bicycle models, tyre dynamics and model-based steering control provides a physical basis for autonomy and vehicle motion control.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Control and Dynamics",
+    "title": "Suspension control and road disturbances",
+    "summary": "We investigate active suspension control using full-vehicle dynamic models, with attention to road disturbances and wheel–road contact.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Environment Understanding",
+    "title": "Driver behaviour assessment",
+    "summary": "We explore the estimation of driver aggressiveness from vehicle trajectories, including the effects of noisy measurements and the learning of behaviour descriptors.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Environment Understanding",
+    "title": "Road hazards and surrounding road users",
+    "summary": "We investigate representations of road hazards and pedestrian behaviour for decision-making, including pothole severity, visual perception and pedestrian state and intent. Prior physical-platform work includes stereo-camera-based pothole detection.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Environment Understanding",
+    "title": "Visual representation for driving decisions",
+    "summary": "We explore learned visual state representations, including encoder–decoder and variational autoencoder models, as inputs to navigation and negotiation policies.",
+    "project_url": null,
+    "code_url": null
+  },
+  {
+    "topic": "Orchestration",
+    "title": "Compositional Skill Orchestration",
+    "summary": "We investigate a modular architecture for coordinating independently developed driving skills and their interfaces, allowing navigation, safety and hazard-specific policies to be combined without duplicating the underlying research.",
+    "project_url": null,
+    "code_url": null
+  }
+]

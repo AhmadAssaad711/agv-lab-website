@@ -4,6 +4,15 @@ title: People
 ---
 <h1>People</h1>
 {% if site.data.people.size > 0 %}{% for person in site.data.people %}
-<article class="entry"><h3>{% if person.profile_url %}<a href="{{ person.profile_url | escape }}">{{ person.name | escape }}</a>{% else %}{{ person.name | escape }}{% endif %}</h3>
-{% if person.role %}<p>{{ person.role | escape }}</p>{% endif %}{% if person.affiliation %}<p class="meta">{{ person.affiliation | escape }}</p>{% endif %}</article>
+<article class="entry">
+  <h2>{% if person.profile_url %}<a href="{{ person.profile_url | escape }}">{{ person.name | escape }}</a>{% else %}{{ person.name | escape }}{% endif %}</h2>
+  {% if person.role %}<p>{{ person.role | escape }}</p>{% endif %}
+  {% if person.affiliation %}<p>{{ person.affiliation | escape }}</p>{% endif %}
+  {% if person.lab %}<p>{{ person.lab | escape }}</p>{% endif %}
+  {% if person.office or person.email or person.phone %}
+  <p>{% if person.office %}<strong>Office:</strong> {{ person.office | escape }}<br>{% endif %}
+  {% if person.email %}<strong>Email:</strong> <a href="mailto:{{ person.email | escape }}">{{ person.email | escape }}</a><br>{% endif %}
+  {% if person.phone %}<strong>Telephone:</strong> {{ person.phone | escape }}{% endif %}</p>
+  {% endif %}
+</article>
 {% endfor %}{% else %}<p class="empty">Lab member profiles to be added.</p>{% endif %}

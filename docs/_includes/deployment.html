@@ -1,5 +1,17 @@
 <h1>Deployment</h1>
-<p>Vehicle platforms, prototypes, software integration, and experimental work.</p>
+<div class="{% if site.data.lab.deployment_image %}intro-with-image{% else %}introduction{% endif %}">
+  <div>
+    <p>Our experimental work focuses on transferring perception, planning and control methods from simulation to physical autonomous ground vehicles.</p>
+    <p>The NV-X1 electric research vehicle at AUB provides a platform for integrating sensors, onboard computing and drive-by-wire actuation. The projects below outline the progression of platform development, software integration and validation.</p>
+  </div>
+  {% if site.data.lab.deployment_image %}
+  <figure>
+    <img src="{{ site.data.lab.deployment_image | relative_url }}" alt="NV-X1 electric research vehicle on the AUB campus">
+    <figcaption>AUB's NV-X1 research vehicle.</figcaption>
+  </figure>
+  {% endif %}
+</div>
+<h2 class="section-heading">Selected deployment projects</h2>
 {% if site.data.fyps.size > 0 %}
   {% assign deployments = site.data.fyps | sort: "academic_year" | reverse %}
   {% assign years = deployments | group_by: "academic_year" %}
